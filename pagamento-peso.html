@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout - Perda de Peso</title>
+<style>
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body {
+  background: linear-gradient(120deg, #020617, #1e293b, #831843);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+.checkout {
+  background: #020617;
+  border: 1px solid #1f2933;
+  border-radius: 16px;
+  max-width: 420px;
+  width: 100%;
+  padding: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+h1 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.price {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #22c55e;
+  margin-bottom: 20px;
+}
+.qr {
+  text-align: center;
+  margin-bottom: 16px;
+}
+.qr img {
+  width: 220px;
+  border-radius: 10px;
+}
+.pix-box {
+  background: #020617;
+  border: 1px dashed #ec4899;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  word-break: break-all;
+  margin-bottom: 12px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ec4899, #db2777);
+  color: white;
+  cursor: pointer;
+}
+button:hover { opacity: 0.9; }
+.secure {
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.7;
+  margin-top: 12px;
+}
+</style>
+</head>
+<body>
+
+<div class="checkout">
+  <h1>Plano Perda de Peso 🔥</h1>
+  <div class="price">R$ 69,90</div>
+
+  <div class="qr">
+    <!-- TROQUE pela imagem do seu QR Code -->
+    <img src="69,90pix.png" alt="QR Code Pix">
+  </div>
+
+  <div class="pix-box" id="pixCode">
+    00020126360014BR.GOV.BCB.PIX0114+5587996536247520400005303986540569.905802BR5901N6001C62190515JESSICAPERSONAL6304F173
+  </div>
+
+  <button onclick="copiarPix()">Copiar código Pix</button>
+
+  <div class="secure">
+    Pagamento 100% seguro via Pix ✅
+  </div>
+</div>
+
+<script>
+function copiarPix() {
+  const texto = document.getElementById("pixCode").innerText;
+  navigator.clipboard.writeText(texto);
+  alert("Código Pix copiado!");
+}
+</script>
+
+</body>
+</html>
